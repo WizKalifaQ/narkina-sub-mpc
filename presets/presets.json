@@ -1,0 +1,34 @@
+{
+  "presets": [
+    {
+      "name": "Lo-Fi Dusty Low"
+    },
+    {
+      "name": "Boom Bap Vinyl Bass"
+    },
+    {
+      "name": "Sub Woofer Shake"
+    },
+    {
+      "name": "Clean Mastering Sub"
+    },
+    {
+      "name": "Clean 808 Cure"
+    },
+    {
+      "name": "Club Sub Punch"
+    },
+    {
+      "name": "Warm Tape 808"
+    },
+    {
+      "name": "Small Speaker Cut"
+    },
+    {
+      "name": "Tight Trap Bass"
+    },
+    {
+      "name": "Init Neutral"
+    }
+  ]
+}

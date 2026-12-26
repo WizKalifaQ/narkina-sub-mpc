@@ -1,0 +1,46 @@
+{
+  "name": "Narkina Sub",
+  "manufacturer": "DLKRaw",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "NKSb",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "file32": "VST/subbassdoctor-arm32.so",
+  "file64": "VST/subbassdoctor-arm64.so",
+  "description": "Precision sub-bass surgical processor for standalone Akai MPC.",
+  "author": "DLK",
+  "url": "",
+  "license": "MIT",
+  "knobs": [
+    {
+      "parameter": 0,
+      "label": "Cure"
+    },
+    {
+      "parameter": 1,
+      "label": "Sub"
+    },
+    {
+      "parameter": 2,
+      "label": "Sat"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 3,
+      "label": "Out"
+    },
+    {
+      "parameter": 4,
+      "label": "In Gain"
+    },
+    {
+      "parameter": 6,
+      "label": "Mix"
+    }
+  ],
+  "vendor": "DLKRaw"
+}

@@ -1,0 +1,30 @@
+{
+  "kit": "mpc-red",
+  "qlinkGroups": "rows",
+  "pages": [
+    {
+      "name": "Main",
+      "controls": [
+        { "param": "CURE", "widget": "knob" },
+        { "param": "SUB",  "widget": "knob" },
+        { "param": "SAT",  "widget": "knob" },
+        { "param": "OUT",  "widget": "knob" }
+      ]
+    },
+    {
+      "name": "Settings",
+      "controls": [
+        { "param": "IN GAIN",  "widget": "knob" },
+        { "param": "MONO SUB", "widget": "switch" },
+        { "param": "MIX",      "widget": "knob" },
+        { "param": "BYPASS",   "widget": "switch" }
+      ]
+    }
+  ],
+  "style": {
+    "background": "ff1e1d1e",
+    "accent": "ffd31145",
+    "text": "ffffffff",
+    "muted": "ff6a6a6c"
+  }
+}
